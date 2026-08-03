@@ -31,6 +31,7 @@
 ## Наборы
 
 - [Antigravity Awesome Skills](https://ofis-ai.ru/skills/antigravity-awesome-skills) — библиотека 1400+ скилов для Antigravity, Claude, Cursor и Codex
+- [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) — 67 MIT-лицензированных скилов для Claude Code и Codex: оркестрация агентов, пулы Codex-воркеров, код-ревью и релизные проверки, AI-оценка, продуктовые, дизайн- и growth-процессы
 - [Лучшие скилы для Claude Code: топ 2026](https://ofis-ai.ru/learn/best-claude-skills) — что реально поставить в первую очередь
 
 ## Как установить скилл
