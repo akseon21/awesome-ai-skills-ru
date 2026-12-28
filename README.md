@@ -28,6 +28,14 @@
 - [Remotion](https://ofis-ai.ru/skills/remotion) — программные видео из React-компонентов
 - [OpenMontage](https://ofis-ai.ru/skills/openmontage) — агентная система видеопроизводства
 
+## Скилы с GitHub (установка через npx)
+
+- [Prompt Compressor](https://github.com/Stason1985/prompt-compressor) — сжимает длинный промпт в короткую задачу, не теряя факты и ограничения
+- [Meeting Notes](https://github.com/Stason1985/meeting-notes) — расшифровка и конспекты встреч на русском: решения, задачи, риски
+- [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru) — собирает безопасный read-only SELECT по схеме и вопросу на русском
+- [Cold Email](https://github.com/Stason1985/cold-email-spru) — холодное письмо на русском с CTA и проверкой стоп-фраз
+- [Video Studio](https://github.com/Stason1985/video-studio-spru) — собирает вертикальный ролик по брифу через ffmpeg
+
 ## Наборы
 
 - [Antigravity Awesome Skills](https://ofis-ai.ru/skills/antigravity-awesome-skills) — библиотека 1400+ скилов для Antigravity, Claude, Cursor и Codex
