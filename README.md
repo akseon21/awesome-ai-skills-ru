@@ -35,6 +35,11 @@
 - [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru) — собирает безопасный read-only SELECT по схеме и вопросу на русском
 - [Cold Email](https://github.com/Stason1985/cold-email-spru) — холодное письмо на русском с CTA и проверкой стоп-фраз
 - [Video Studio](https://github.com/Stason1985/video-studio-spru) — собирает вертикальный ролик по брифу через ffmpeg
+- [Office Docs](https://github.com/Stason1985/office-docs) — собирает и читает DOCX/PPTX без внешних библиотек, только стандартная библиотека Python
+- [Frontend UI](https://github.com/Stason1985/frontend-ui) — проверяет HTML/CSS на вёрстку, доступность, контраст и адаптивность
+- [Browser Check](https://github.com/Stason1985/browser-check) — прогоняет JSON-сценарий веб-флоу по локальным HTML-снимкам
+- [Skill MCP Builder](https://github.com/Stason1985/skill-mcp-builder) — генерирует скилл и MCP-сервер из описания задачи
+- [Deliverability](https://github.com/Stason1985/deliverability) — аудит SPF/DKIM/DMARC и прогноз bounce-риска по базе
 
 ## Наборы
 
