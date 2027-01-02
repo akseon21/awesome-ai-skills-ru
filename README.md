@@ -28,6 +28,19 @@
 - [Remotion](https://ofis-ai.ru/skills/remotion) — программные видео из React-компонентов
 - [OpenMontage](https://ofis-ai.ru/skills/openmontage) — агентная система видеопроизводства
 
+## Скилы с GitHub (установка через npx)
+
+- [Prompt Compressor](https://github.com/Stason1985/prompt-compressor) — сжимает длинный промпт в короткую задачу, не теряя факты и ограничения
+- [Meeting Notes](https://github.com/Stason1985/meeting-notes) — расшифровка и конспекты встреч на русском: решения, задачи, риски
+- [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru) — собирает безопасный read-only SELECT по схеме и вопросу на русском
+- [Cold Email](https://github.com/Stason1985/cold-email-spru) — холодное письмо на русском с CTA и проверкой стоп-фраз
+- [Video Studio](https://github.com/Stason1985/video-studio-spru) — собирает вертикальный ролик по брифу через ffmpeg
+- [Office Docs](https://github.com/Stason1985/office-docs) — собирает и читает DOCX/PPTX без внешних библиотек, только стандартная библиотека Python
+- [Frontend UI](https://github.com/Stason1985/frontend-ui) — проверяет HTML/CSS на вёрстку, доступность, контраст и адаптивность
+- [Browser Check](https://github.com/Stason1985/browser-check) — прогоняет JSON-сценарий веб-флоу по локальным HTML-снимкам
+- [Skill MCP Builder](https://github.com/Stason1985/skill-mcp-builder) — генерирует скилл и MCP-сервер из описания задачи
+- [Deliverability](https://github.com/Stason1985/deliverability) — аудит SPF/DKIM/DMARC и прогноз bounce-риска по базе
+
 ## Наборы
 
 - [Antigravity Awesome Skills](https://ofis-ai.ru/skills/antigravity-awesome-skills) — библиотека 1400+ скилов для Antigravity, Claude, Cursor и Codex
